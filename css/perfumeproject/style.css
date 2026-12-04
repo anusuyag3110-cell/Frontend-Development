@@ -1,0 +1,95 @@
+
+/* Universal Selector */
+/* All HTML elements-க்கும் default padding மற்றும் margin-ஐ remove செய்கிறது */
+* {
+    padding: 0;
+    margin: 0;
+}
+
+/* Navigation Bar */
+/* Navigation bar-க்கு black background மற்றும் white text கொடுக்கிறது */
+nav {
+    background-color: black;
+    color: white;
+    padding: 20px; /* Navigation bar-க்குள் space கொடுக்கிறது */
+}
+
+/* h1, ul, li elements-ஐ ஒரே line-ல் display செய்கிறது */
+li, ul, h1 {
+    display: inline;
+}
+
+/* Navigation menu-வை வலது பக்கமாக நகர்த்துகிறது */
+ul {
+    margin-left: 60%;
+}
+
+/* List items-க்கு gray color கொடுக்கிறது */
+/* Mouse pointer-ஐ கொண்டு செல்லும்போது hand cursor காட்டுகிறது */
+li {
+    color: gray;
+    cursor: pointer;
+}
+
+/* Mouse-ஐ list item மீது வைக்கும்போது white color ஆக மாறுகிறது */
+li:hover {
+    color: white;
+}
+
+/* Search Input */
+/* Search box-ன் width மற்றும் உள்ளே இருக்கும் space-ஐ அமைக்கிறது */
+input {
+    width: 50%;
+    padding: 20px;
+}
+
+/* Search Bar */
+/* Search section-க்கு padding கொடுத்து search box-ஐ center-ல் வைக்கிறது */
+.serachbar {
+    padding: 50px;
+    text-align: center;
+}
+
+/* Product Box */
+/* ஒவ்வொரு product-க்கும் black border கொடுக்கிறது */
+/* inline-block மூலம் product boxes ஒரே வரிசையில் வர உதவுகிறது */
+/* ஒவ்வொரு box-க்கும் 220px width கொடுக்கிறது */
+.box {
+    border-width: 2px;
+    border-style: solid;
+    border-color: black;
+    display: inline-block;
+    width: 220px;
+}
+
+/* Products Section */
+/* Product boxes-ஐ center alignment-ல் வைக்கிறது */
+.products {
+    text-align: center;
+}
+
+/* Product Box Hover Effect */
+/* Mouse-ஐ product box மீது வைக்கும்போது background black ஆக மாறுகிறது */
+/* Text white ஆக மாறுகிறது */
+/* Hand cursor காட்டுகிறது */
+.box:hover {
+    background-color: black;
+    color: white;
+    cursor: pointer;
+}
+
+/* About Section */
+/* About content-ஐ center-ல் வைத்து padding கொடுக்கிறது */
+.about {
+    text-align: center;
+    padding: 20px;
+}
+
+/* Contact Section */
+/* Contact section-க்கு black background மற்றும் white text கொடுக்கிறது */
+/* Text-ஐ center alignment-ல் வைக்கிறது */
+.contact {
+    background-color: black;
+    color: white;
+    text-align: center;
+}

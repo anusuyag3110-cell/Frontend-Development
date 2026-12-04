@@ -1,0 +1,19 @@
+<style>/* if i clic the change button it can be cnage the size of the width*/
+    div{
+        background-color: black;
+        width: 100px;
+        height: 100px;
+        transition: 2s;/*  thi sgive the tansition animated movement for 2 second*/
+    }
+    .widthmax{
+        width: 900px;
+    }
+</style>
+<div id="box"></div>
+<button onclick="change()">change</button>
+<script>
+    var box=document.getElementById("box")
+    function change(){
+        box.setAttribute("class","widthmax")//class id are atrribute "An attribute provides additional information about an HTML element."
+    }
+</script>

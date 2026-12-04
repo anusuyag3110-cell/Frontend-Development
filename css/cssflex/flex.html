@@ -1,0 +1,67 @@
+<style>
+    h1 {
+        background-color: greenyellow;
+        /* Sets the background colour of all h1 elements */
+
+        margin: 1px;
+        /* Adds 1px space outside the element */
+
+        padding: 2px;
+        /* Adds 2px space inside the element */
+    }
+
+    .archu {
+        display: flex;
+        /* Makes this div a flex container.
+           Its direct children (h2) become flex items.
+           Default flex-direction is row. */
+
+        background-color: aqua;
+        /* Sets the parent div background colour */
+
+        flex-direction: row;
+        /* Default: row
+           Arranges children horizontally (left to right) */
+    }
+
+    h3 {
+        background-color: pink;
+        /* Sets the background colour of all h3 elements */
+
+        margin: 1px;
+        /* Adds 1px outside spacing */
+
+        padding: 2px;
+        /* Adds 2px inside spacing */
+    }
+
+    .arulmain {
+        display: flex;
+        /* Makes this div a flex container */
+
+        flex-direction: column;
+        /* Changes the default row direction to column.
+           Arranges children vertically (top to bottom) */
+    }
+
+</style>
+
+<!-- Normal div: h1 elements are block elements.
+     So they appear one below another by default. -->
+<div class="anu">
+    <h1>one</h1>
+    <h1>two</h1>
+    <h1>three</h1>
+</div>
+
+<!-- Flexbox with row direction -->
+<div class="archu">
+    <h2>amma</h2>
+    <h2>appa</h2>
+</div>
+
+<!-- Flexbox with column direction -->
+<div class="arulmain">
+    <h3>arul</h3>
+    <h3>mani</h3>
+</div>

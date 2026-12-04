@@ -1,0 +1,56 @@
+<style>
+    .one{
+        background-color: blue;
+        color: aliceblue;
+        position: static;
+
+    }
+    
+    .two{
+        background-color:purple;
+        color: aliceblue;
+        position: relative;
+        top: 20px;
+        
+    }
+    
+    .three{
+        background-color: green;
+        color: aliceblue;
+        margin-top: 30px;
+        
+    }
+    
+    .four{
+        background-color:palevioletred;
+        color: aliceblue;
+        
+    }
+    .five{
+        background-color: black;
+        width: 100px;
+        height: 50px;
+        position:relative;
+        top :20px;
+        left:20px;
+        z-index: 1;
+    }
+    .six{
+        background-color:red;
+        width: 50px;
+        height: 30px;
+        position:relative;
+        z-index: 2;
+    }
+</style>
+
+
+
+
+<div class="one">hello</div><!-- if use to controle the position  normal all on ststic it does not chance the poistion it is fixed way-->
+<div class="two">i am anu</div> <!--relative  to change the positio were u want need and padding an marign are also use but the completely move the with other position by use this to override it it dont not move the other properities-->
+<div class="three">teddy</div><!--it completely movieing the other obeject-->
+<div class="four">family</div>
+<div class="five"></div><!-- baesd on the z index the fist and secod like front and beyond shoud be decied-->
+<div class="six"></div><!-- it have high index 2 so that it should be front and and five zindex 1 should be back-->
+

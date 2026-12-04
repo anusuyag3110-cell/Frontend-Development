@@ -1,0 +1,23 @@
+<input id="input">
+<button onclick="add()">Add</button>
+<ul id="list-container">
+  <li>Hello
+    <button onclick="deleteItem(event)">Delete</button>
+  </li>
+</ul>
+
+<script>
+  var ul = document.getElementById("list-container");
+  var input = document.getElementById("input");
+
+  function add() {
+    var listitem = document.createElement("li");// namaku listthan add aganumso create the element 
+    listitem.innerHTML = input.value + ' <button onclick="deleteItem(event)">Delete</button>';//ethula  input value dirct vagurom athu iruka textmatum vagama atha fulla vagurathukaga nama innerhtml use pannrom + athukuda dete button html tagmulama athu place craet pannurom
+    ul.append(listitem);
+    
+  }
+
+  function deleteItem(event) {
+    event.target.parentElement.remove();// parent node na  button parent node vathu list so athaium sethu delete aagum
+  }
+</script>

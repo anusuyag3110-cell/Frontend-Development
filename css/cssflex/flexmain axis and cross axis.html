@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html>
+<head><!-- fisrt main axis{justify content} and second cross axis(align items) -->
+<style>
+  .one{
+    display: flex;
+    flex-direction: row; /* Main Axis is Row */
+    background-color: greenyellow;
+    padding: 10px;
+    height: 400px;
+    justify-content: center; /* Centers items horizontally along the Main Axis */
+  }
+  .two{
+    display: flex;
+    flex-direction: column; /* Main Axis is Row */
+    background-color:blueviolet;
+    padding: 10px;
+    height: 400px;
+    align-items: center; /* Centers items horizontally along the Main Axis */
+  }
+
+  h1 {
+    background-color: black;
+    color: white;
+    padding: 5px;
+    margin: 5px;
+    height: fit-content;
+  }
+  h2  {
+    background-color: black;
+    color: white;
+    padding: 5px;
+    margin: 5px;
+    height: fit-content;
+  }
+</style>
+</head>
+<body>
+
+  <div class="one"><!-- main axis  athuvathu flex direction roe iruku  athuku main axis x apo jusipy content use panum cross axis vennuna align item use pannum-->
+    <h1>One</h1>
+
+  </div>
+  <div class="two"><!-- same that ethula main vathu coloumn so athu y axis justipy content cross axis rowku align center podanum-->
+  <h2>two</h2>   </div>
+
+</body>
+</html>

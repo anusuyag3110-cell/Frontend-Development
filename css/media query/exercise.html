@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <style>
+    /* Desktop / Large Screen (> 600px) - Box left-la float aagum, text pakkathula varum */
+    .one {
+      background-color: black;
+      margin: 5px;
+      height: 100px;
+      width: 100px;
+      float: left;
+    }
+
+    /* Mobile / Small Screen (<= 600px) - Float cancel aagum, text box-ku keela varum */
+    @media screen and (max-width: 600px) {
+      .one {
+        float: none;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div>
+    <div class="one"></div>
+    <p>Lorem ipsum, dolor sit amet consectetur adipisicing elit. Voluptates repellendus, cum minima veritatis quasi harum! Doloribus, sint voluptatibus.</p>
+  </div>
+
+</body>
+</html>

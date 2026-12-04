@@ -1,0 +1,75 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Guess the Number</title>
+</head>
+
+<body>
+
+    <!-- Main heading -->
+    <center>
+        <h1>Guess the Number</h1>
+
+        <!-- Horizontal line -->
+        <hr>
+
+        <!-- Display the initial score -->
+        <h3>Score: <span id="score">10</span></h3>
+
+        <!-- Input box: User enters a number -->
+        <input type="number" id="one" placeholder="Enter your guess">
+
+        <!-- Button: Calls random() function when clicked -->
+        <button type="button" onclick="random()">Guess</button>
+
+        <!-- Empty heading: Displays correct or wrong message -->
+        <h3 id="result"></h3>
+
+    </center>
+
+    <script>
+
+        // Generate a random number between 1 and 10
+        var computer = Math.floor(Math.random() * 10) + 1;
+
+        // Set the initial score to 10
+        var score = 10;
+
+        // Create a function that runs when the Guess button is clicked
+        function random() {
+
+            // Get the user's input and convert it into a number
+            var one = Number(document.getElementById("one").value);
+
+            // Check whether the user's number matches the computer's number
+            if (one === computer) {
+
+                // Increase the score by 1
+                score = score + 1;
+
+                // Display the correct guess message
+                document.getElementById("result").innerHTML = "Correct Guess!";
+
+            }
+
+            // If the user's number does not match
+            else {
+
+                // Decrease the score by 1
+                score = score - 1;
+
+                // Display the wrong guess message
+                document.getElementById("result").innerHTML = "Wrong Guess! Try Again";
+
+            }
+
+            // Update the score on the webpage
+            document.getElementById("score").innerHTML = score;
+
+        }
+
+    </script>
+
+</body>
+</html>

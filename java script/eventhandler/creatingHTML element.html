@@ -1,0 +1,80 @@
+<!-- APPEND-->
+<!--<div id="one">
+    <h1>Hello</h1>
+</div>
+
+<script>
+    // Select the div element
+    var div = document.getElementById("one");
+
+    // Create a new paragraph
+    var p = document.createElement("p");
+
+    // Add text to the paragraph
+    p.textContent = "Welcome";
+
+    // Insert the paragraph at the end of the div
+    div.append(p);
+</script>
+
+
+
+
+
+<!- prepand->
+
+<div id="one">
+    <h1>Hello</h1>
+</div>
+
+<script>
+    // Select the div element
+    var div = document.getElementById("one");
+
+    // Create a new paragraph
+    var p = document.createElement("p");
+
+    // Add text to the paragraph
+    p.textContent = "Welcome";
+
+    // Insert the paragraph at the beginning of the div
+    div.prepend(p);
+</script> -->
+
+<!--insertadjusthtml-->
+
+<div id="one">
+    Hello
+</div>
+
+<script>
+    // Select the div element
+    var div = document.getElementById("one");
+
+    // Create a new h1 element
+    var h1 = document.createElement("h1");
+
+    // Add text inside h1
+    h1.textContent = "Welcome";
+
+    //Adds the new element at the beginning inside the div.
+
+    //div.insertAdjacentElement("afterbegin", h1);
+
+
+    //Adds the new element at the end inside the div.
+    //div.insertAdjacentElement("beforeend", h1);
+
+    //Adds the new element after the selected div, outside it.
+    //div.insertAdjacentElement("afterend", h1);
+
+
+
+
+
+    // Insert the h1 before the div
+    div.insertAdjacentElement("beforebegin", h1);
+</script>
+
+
+

@@ -1,0 +1,70 @@
+<!-- ethula vathu tecontect variable carte panni athula kuduthurukom and direct id acces  panni.texcontnt ="john kudukalam but usthe event function whith give the text use the event object donnot give the text atha button enna iruko atha print pannum"-->
+
+<!--<h1 id="result"></h1>  
+<button id="john"  onclick="one()">john</button>
+<button id="karthi" onclick="two()">karthi</button>
+<button id="praveen" onclick="three()">praveen</button>
+<script>
+    var a =document.getElementById("result")
+  
+    function one(){
+        var john=document.getElementById("john").textContent
+        document.getElementById("result").textContent=john
+   
+    }
+    function two(){
+        var karthi=document.getElementById("karthi").textContent
+        document.getElementById("result").textContent=karthi
+    }
+    function three(){
+        var praveen=document.getElementById("praveen").textContent
+        document.getElementById("result").textContent =praveen
+    }
+
+    
+</script> -->
+
+
+<!----EVENT OBJECT-->
+
+<!--<h1 id="result"> name</h1>  
+<button id="john"  onclick="one(event)">john</button>
+<button id="karthi" onclick="two(event)">karthi</button>
+<button id="praveen" onclick="three(event)">praveen</button>
+<script>
+    var result=document.getElementById("result")
+
+    function one(event){
+        result.textContent=event.target.textContent
+    
+    }
+    function two(event){
+        result.textContent=event.target.textContent
+    
+    }
+    function three(event){
+        result.textContent=event.target.textContent
+    
+    }
+
+</script>-->
+
+<!-- if id kudukama use panna-->
+
+<h1 id="result">Name</h1>
+
+<button onclick="update(event)">John</button>
+<button onclick="update(event)">Karthi</button>
+<button onclick="update(event)">Praveen</button>
+
+<script>
+    // Select the h1 element
+    var result = document.getElementById("result");
+
+    // Common function for all buttons
+    function update(event) {
+
+        // Get the clicked button's text and display it
+        result.textContent = event.target.textContent;
+    }
+</script>
